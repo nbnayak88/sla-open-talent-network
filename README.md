@@ -583,3 +583,24 @@ PRIVATE LIMITED and the Euron Open Talent contributors.
 <p align="center">
   <sub>If Euron Open Talent is useful to you, <a href="https://github.com/euron-sde-team/euron-open-talent-network/stargazers">star the repository</a>: it helps others find it.</sub>
 </p>
+
+
+## SuperIntern Labs & SuperFellow Labs
+
+**Build Evidence. Unlock Your Next Opportunity.**
+
+### SuperIntern Labs
+
+**Discover. Experiment. Build.**
+
+A Career Launch Lab for students, fresh graduates and aspiring professionals to build enterprise-ready capabilities through guided projects, experimentation, AI-enabled learning and demonstrable proof of work.
+
+### SuperFellow Labs
+
+**Reinvent. Contribute. Rise.**
+
+A Career Relaunch Lab for experienced professionals currently between roles or returning from a career break to refresh capabilities, contribute through architecture, consulting, mentoring and innovation, and build evidence for their next opportunity.
+
+Both pathways connect to the 20 SuperLabs, Talent Evidence Passport and corporate talent opportunities. Participation does not guarantee employment; engagement terms are agreed separately.
+
+[Explore Talent Labs](https://nbnayak88.github.io/sla-open-talent-network/docs/talent-labs/)
